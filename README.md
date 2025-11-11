@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Welcome to My Digital Lab
+# 👋 Welcome
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Umar%20Farooq&fontSize=42&fontAlignY=32&desc=Data%20Scientist%20|%20ML%20Engineer%20|%20AI%20Solutions%20Architect&descAlignY=51&descAlign=50&animation=twinkling" width="100%"/>
 
@@ -12,24 +12,24 @@
 
 <div align="center">
 
-### 🎯 Currently Working On
+### 🎯 What I am Working On
 
 <table>
 <tr>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/artificial-intelligence.png" width="60"/><br/>
-<b>Multi-Agent Systems</b><br/>
-<sub>Building intelligent agent orchestration</sub>
+<b>Agentic Systems</b><br/>
+<sub>Agents that plan, use tools, and remember</sub>
 </td>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/cloud.png" width="60"/><br/>
-<b>Cloud ML Pipelines</b><br/>
-<sub>Scalable deployment architectures</sub>
+<b>Real-Time Voice & Vision</b><br/>
+<sub>Live ASR, TTS, and VLM pipelines</sub>
 </td>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/brain.png" width="60"/><br/>
-<b>LLM Fine-tuning</b><br/>
-<sub>Domain-specific model optimization</sub>
+<b>Fast, Low-Cost Inference</b><br/>
+<sub>vLLM, TensorRT-LLM, caching & batching</sub>
 </td>
 </tr>
 </table>
@@ -46,43 +46,45 @@ class DataScientist:
         self.name = "Umar Farooq"
         self.role = "Data Scientist & ML Engineer"
         self.location = "Lahore, Pakistan 🇵🇰"
-        self.education = "Certified in Data Science & ML | Knowledge Streams"
         
     def get_skills(self):
         return {
-            "ai_ml": ["LLMs", "Computer Vision", "Time Series", "RAG", "Fine-tuning"],
-            "frameworks": ["TensorFlow", "PyTorch", "LangChain", "CrewAI", "LlamaIndex"],
-            "cloud": ["AWS (Bedrock, EC2, S3)", "GCP (BigQuery)", "Docker"],
-            "databases": ["MongoDB", "PostgreSQL", "Redis", "Redshift"],
-            "deployment": ["FastAPI", "CI/CD", "MLOps", "Microservices"],
-            "tools": ["Git", "Selenium", "n8n", "Vapi", "ElevenLabs"]
+            "ai_ml": [
+                "Reasoning models", "Multimodal (vision, audio, video)", "On-device / edge AI", "Distillation + DPO/ORPO", "Quantization (QLoRA, AWQ)"
+            ],
+            "frameworks": [
+                "PyTorch", "JAX", "LangGraph", "AutoGen", "vLLM", "TensorRT-LLM"
+            ],
+            "cloud": [
+                "AWS (Bedrock, EKS, S3)", "GCP (Vertex AI, BigQuery)", "Kubernetes", "Docker"
+            ],
+            "databases": [
+                "PostgreSQL (pgvector)", "MongoDB", "Redis", "ClickHouse"
+            ],
+            "deployment": [
+                "FastAPI", "gRPC", "CI/CD", "Observability (Prometheus, Grafana)"
+            ],
+            "tools": [
+                "Git", "Weights & Biases", "Langfuse", "Arize Phoenix", "MLflow", "n8n", "Vapi", "ElevenLabs"
+            ]
         }
     
     def current_focus(self):
         return [
-            "Building production-grade AI agents with CrewAI & AutoGen",
-            "Fine-tuning Vision-Language Models (VLMs) for real-world tasks",
-            "Implementing RAG systems with advanced retrieval techniques",
-            "Developing real-time computer vision pipelines with YOLO & SAM",
-            "Architecting agentic workflows with LangGraph & LangChain"
+            "Agent systems with planning, tools, and memory (LangGraph, AutoGen)",
+            "Fast, low-cost inference (vLLM, TensorRT-LLM, KV cache)",
+            "Real-time voice + vision apps (ASR, TTS, VLMs)",
+            "Fine-tuning with LoRA/QLoRA and preference methods (DPO/ORPO)",
+            "Modern vision pipelines (SAM 2, strong detectors/segmenters)",
+            "Safety, evals, and tracing in production (Langfuse, W&B)"
         ]
 
 me = DataScientist()
 print(me.get_skills())
+
 ```
 
-<div align="center">
 
-### ⚡ Quick Stats
-
-![](https://img.shields.io/badge/Production_Systems_Deployed-6+-00D9FF?style=for-the-badge&labelColor=1a1a2e)
-![](https://img.shields.io/badge/Daily_API_Requests-10K+-00D9FF?style=for-the-badge&labelColor=1a1a2e)
-![](https://img.shields.io/badge/ML_Models_In_Production-15+-00D9FF?style=for-the-badge&labelColor=1a1a2e)
-![](https://img.shields.io/badge/Enterprise_Client_Projects-8+-00D9FF?style=for-the-badge&labelColor=1a1a2e)
-
-> 💼 **Note:** Most of my contributions are in private organizational repositories where I build production ML systems daily.
-
-</div>
 
 ---
 
@@ -222,39 +224,41 @@ print(me.get_skills())
 </div>
 
 ---
-
 ## 📊 Professional Highlights
 
 <div align="center">
 
 ### 🏢 Organizational Work
 
-> 💼 I work extensively with **private enterprise repositories** building production-grade AI systems. My public GitHub doesn't reflect the full scope of my daily development work.
+> Most of my code lives in private client repos. Public GitHub shows only a slice of the day-to-day work.
 
 <table>
 <tr>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/company.png" width="60"/><br/>
-<b>Enterprise Projects</b><br/>
+<b>Enterprise Delivery</b><br/>
 <sub>8+ client organizations</sub><br/>
-<sub>Production ML systems</sub>
+<sub>Production AI systems</sub>
 </td>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/code.png" width="60"/><br/>
-<b>Daily Contributions</b><br/>
-<sub>Private repositories</sub><br/>
-<sub>Team collaborations</sub>
+<b>Private Contributions</b><br/>
+<sub>Daily work in private repos</sub><br/>
+<sub>Code reviews & pairing</sub>
 </td>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/deployment.png" width="60"/><br/>
-<b>Production Systems</b><br/>
-<sub>15+ ML models deployed</sub><br/>
-<sub>24/7 monitoring</sub>
+<b>Production Operations</b><br/>
+<sub>15+ models in production</sub><br/>
+<sub>24/7 monitoring & alerts</sub>
 </td>
 </tr>
 </table>
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&count_private=true&include_all_commits=true&rank_icon=github" />
+</div>
+
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api?username=UmarFarooq-DS&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&count_private=true&include_all_commits=true&rank_icon=github" />
 
 </div>
 
@@ -271,15 +275,17 @@ print(me.get_skills())
 <tr>
 <td width="60%">
 
-**Advanced AI-powered chatbot** serving as comprehensive music industry intelligence platform with automated BigQuery query generation.
+**AI assistant for music analytics** with natural language to SQL over BigQuery.
+
 
 **Key Features:**
-- 🎯 Real-time analytics dashboard
-- 🤖 Natural language to SQL conversion
-- 📊 Automated reporting pipeline
-- ⚡ Sub-second query response times
+- 🎯 Live analytics dashboard
+- 🧠 Text → SQL generation
+- 📊 Automated reporting
+- ⚡ Sub-second queries
 
-**Impact:** Reduced manual query time by 85%, serving 1000+ queries daily
+**Impact:** Cut manual queries by 85%, 1K+ queries/day
+
 
 </td>
 <td width="40%">
@@ -297,7 +303,6 @@ Tech Stack:
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/nala-ai)
 
 </details>
 
@@ -308,15 +313,16 @@ Tech Stack:
 <tr>
 <td width="60%">
 
-**Industrial-grade detection system** using YOLOv12 for real-time monitoring of production environments.
+**Industrial vision system** using modern detectors for 24/7 plant monitoring.
 
 **Key Features:**
 - 🎯 98.5% detection accuracy
 - ⚡ 60 FPS processing speed
-- 🚨 Automated alert system
+- ⚡ ~60 FPS throughput
+- 🚨 Automated alerts
 - 📹 Multi-camera support
 
-**Impact:** Prevented 15+ potential incidents, monitoring 24/7 operations
+**Impact:** Prevented 15+ potential incidents
 
 </td>
 <td width="40%">
@@ -334,7 +340,6 @@ Tech Stack:
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/gas-detection)
 
 </details>
 
@@ -345,33 +350,33 @@ Tech Stack:
 <tr>
 <td width="60%">
 
-**Personalized AI health assistant** leveraging AWS Bedrock with fine-tuned LLMs and RAG architecture.
+**Personalized health assistant** with grounded answers over medical literature.
 
 **Key Features:**
-- 🧬 Evidence-based recommendations
-- 🤖 Fine-tuned medical LLMs
-- 📚 RAG with medical literature
-- 🔒 HIPAA-compliant architecture
+- 🧬 Evidence-based guidance
+- 🤖 Fine-tuned medical models
+- 📚 Literature-backed responses
+- 🔒 Privacy-first design
 
-**Impact:** Serving 500+ users with personalized health insights
+
+**Impact:** Serving 500+ users with tailored insights
 
 </td>
 <td width="40%">
 
 ```yaml
 Tech Stack:
-  AI: AWS Bedrock, Fine-tuned LLMs
+  AI: Bedrock-hosted LLMs
   Framework: LangChain, LangGraph
   Database: PostgreSQL
   Deploy: Docker, AWS EC2
-  Security: Encryption, HIPAA compliance
+  Security: Encryption, access controls
 ```
 
 </td>
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/health-assistant)
 
 </details>
 
@@ -382,13 +387,13 @@ Tech Stack:
 <tr>
 <td width="60%">
 
-**Comprehensive valuation system** with ARIMA time series modeling for future earnings forecasting.
+**Comprehensive valuation system** with time-series forecasting and market signals.
 
 **Key Features:**
-- 📈 Advanced time series forecasting
-- 💹 Multi-factor valuation models
-- 📊 Real-time market analytics
-- 🎯 90%+ prediction accuracy
+- 📈 Forecast future earnings
+- 💹 Multi-factor valuation
+- 📊 Live market analytics
+- 🎯 >90% prediction accuracy
 
 **Impact:** Valued $50M+ in music catalogs with high accuracy
 
@@ -397,7 +402,7 @@ Tech Stack:
 
 ```yaml
 Tech Stack:
-  ML: ARIMA, Statsmodels
+  ML: Statsmodels, ARIMA
   Backend: FastAPI, Python
   Database: BigQuery, Redis
   Deploy: Docker, GCP
@@ -408,7 +413,6 @@ Tech Stack:
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/music-valuation)
 
 </details>
 
@@ -419,15 +423,14 @@ Tech Stack:
 <tr>
 <td width="60%">
 
-**Plug-and-play similarity engine** enabling image-based product recommendations using computer vision.
+**Image-based search** for product recommendations.
 
 **Key Features:**
-- 🖼️ Image-to-product matching
-- 🎯 Vector similarity search
-- ⚡ <100ms response time
-- 🔄 Real-time reindexing
+- 🖼️ Image → product matching
+- 🔎 Vector similarity search
+- 🔄 Real-time reindex
 
-**Impact:** 40% increase in product discovery, 25% boost in conversions
+**Impact** +40% product discovery, +25% conversions
 
 </td>
 <td width="40%">
@@ -445,7 +448,6 @@ Tech Stack:
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/similarity-engine)
 
 </details>
 
@@ -456,15 +458,16 @@ Tech Stack:
 <tr>
 <td width="60%">
 
-**Automated agent system** for processing and summarizing YouTube videos with GPT integration.
+**Automated agent system** to process and summarize videos at scale.
 
 **Key Features:**
-- 🎥 Automated video processing
-- 📝 AI-powered summarization
-- 🔊 Text-to-speech conversion
+- 🎥 Automated ingestion
+- 📝 AI summaries
+- 🔊 Text-to-speech
 - 🤖 Multi-agent orchestration
 
-**Impact:** Processed 10K+ videos, saved 500+ hours of manual work
+
+**Impact:** 10K+ videos processed, 500+ hours saved
 
 </td>
 <td width="40%">
@@ -472,62 +475,29 @@ Tech Stack:
 ```yaml
 Tech Stack:
   Automation: Selenium, YouTube API
-  AI: GPT-4, Whisper
+  AI: LLMs, Whisper
   TTS: ElevenLabs
   Backend: Python, FastAPI
-  Deploy: Docker, Cron jobs
+  Deploy: Docker, Cron
 ```
 
 </td>
 </tr>
 </table>
 
-[![View Project](https://img.shields.io/badge/View_Project-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/youtube-summarizer)
 
 </details>
 
 </div>
 
 ---
-
-## 🎓 Certifications & Achievements
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/certificate.png" width="60"/><br/>
-<b>Data Science & ML</b><br/>
-<sub>Knowledge Streams</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/rocket.png" width="60"/><br/>
-<b>6+ Production Systems</b><br/>
-<sub>Successfully Deployed</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/server.png" width="60"/><br/>
-<b>10K+ Daily Requests</b><br/>
-<sub>Microservices at Scale</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/artificial-intelligence.png" width="60"/><br/>
-<b>LLM Fine-tuning Expert</b><br/>
-<sub>RAG & Multi-Agent Systems</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
 ---
 
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&custom_title=Contribution%20Graph&hide_border=true&border_radius=15&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area_color=0D1117&title_color=00D9FF&area=true" width="98%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=UmarFarooq-DS&custom_title=Contribution%20Graph&hide_border=true&border_radius=15&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area_color=0D1117&title_color=00D9FF&area=true" width="98%">
 
 </div>
 
@@ -537,7 +507,7 @@ Tech Stack:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" width="98%">
+<img src="https://github-profile-trophy.vercel.app/?username=UmarFarooq-DS&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" width="98%">
 
 </div>
 
@@ -625,24 +595,25 @@ mindmap
 ### 🤝 Open to Collaborate On
 
 | Domain | Technologies | Use Cases |
-|--------|-------------|-----------|
-| **🤖 Agentic AI Systems** | CrewAI, AutoGen, LangGraph | Multi-agent workflows, Autonomous systems, Tool-using agents |
-| **👁️ Computer Vision** | YOLO v8-11, SAM, Detectron2 | Real-time detection, Segmentation, Video analytics |
-| **🎨 Vision-Language Models** | GPT-4V, CLIP, BLIP, Gemini Pro Vision | Multimodal AI, Image understanding, Visual QA |
-| **🧠 Advanced RAG Systems** | LangChain, LlamaIndex, Vector DBs | Hybrid search, Re-ranking, Knowledge retrieval |
-| **⚡ LLM Fine-tuning** | LoRA, QLoRA, Unsloth, PEFT | Domain adaptation, Instruction tuning, Custom models |
-| **☁️ Production ML** | AWS Bedrock, GCP Vertex AI, Docker | Scalable deployments, MLOps, Monitoring |
+|--------|--------------|-----------|
+| **🤖 Agentic AI Systems** | LangGraph, CrewAI, AutoGen | Tool-using agents, planning, memory |
+| **🎙️ Real-Time Voice & Vision** | ASR/TTS, Streaming VLMs, OpenCV | Live copilots, video analytics, callbots |
+| **🧩 Multimodal & VLMs** | Modern VLMs, grounding, OCR | Image QA, doc understanding, captioning |
+| **⚡ Inference & Serving** | vLLM, TensorRT-LLM, Triton, KV cache | Low-latency APIs, batching, cost control |
+| **📱 Edge & On-Device AI** | Jetson, ONNX Runtime, Core ML, WebGPU | Offline apps, robotics, IoT |
+| **🛡️ Evals, Safety & Observability** | Langfuse, W&B, Phoenix, MLflow | Tracing, benchmarks, guardrails |
 
 </div>
+
 
 ---
 
 <div align="center">
 
-### 💭 Latest Thoughts
+### 📝 Latest Writing
 
 <a href="https://medium.com/@UmarFarooq-DS">
-  <img src="https://github-readme-medium-recent-article.vercel.app/medium/@UmarFarooq-DS/0" alt="Recent Article 0">
+  <img src="https://github-readme-medium-recent-article.vercel.app/medium/@UmarFarooq-DS/0" alt="Latest Medium article" />
 </a>
 
 </div>
@@ -651,9 +622,9 @@ mindmap
 
 <div align="center">
 
-### ⚡ Fun Fact
+### ⚡ One-liner
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Turning%20data%20into%20decisions,%20models%20into%20products,%20and%20ideas%20into%20impact.&author=Umar%20Farooq" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Turn%20data%20into%20decisions%2C%20models%20into%20products%2C%20and%20ideas%20into%20impact.&author=Umar%20Farooq" alt="Quote" />
 
 </div>
 
@@ -661,11 +632,11 @@ mindmap
 
 <div align="center">
 
-### 📊 Visitor Count
+### 📊 Visitors
 
-![Visitor Count](https://profile-counter.glitch.me/YOUR_GITHUB_USERNAME/count.svg)
+![Visitor Counter](https://profile-counter.glitch.me/UmarFarooq-DS/count.svg)
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=UmarFarooq-DS&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views badge" />
 
 </div>
 
@@ -676,9 +647,9 @@ mindmap
 ### 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UmarFarooq-DS/UmarFarooq-DS/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UmarFarooq-DS/UmarFarooq-DS/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/UmarFarooq-DS/UmarFarooq-DS/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
@@ -687,10 +658,9 @@ mindmap
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%" alt="Footer wave"/>
 
-### 💼 Open for Opportunities | 🚀 Let's Build Something Amazing Together
+### 💼 Open to opportunities • 🚀 Let's build useful things
 
-**⭐️ From [UmarFarooq-DS](https://github.com/YOUR_GITHUB_USERNAME) | Made with ❤️ and ☕**
-
+**⭐️ From <a href="https://github.com/UmarFarooq-DS">UmarFarooq-DS</a> | Made with ❤️ and ☕**
 </div>
